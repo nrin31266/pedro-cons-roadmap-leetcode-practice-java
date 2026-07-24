@@ -20,10 +20,10 @@ https://github.com/pedro-cons/roadmap-leetcode
 
 ```text
 src/
-├── array_and_hashing/
-├── binary_search/
-├── linked_list/
-├── sliding_window/
-├── stack/
-├── trees/
-└── two_pointers/
+├── roadmap.array_and_hashing/
+├── roadmap.binary_search/
+├── roadmap.linked_list/
+├── roadmap.sliding_window/
+├── roadmap.stack/
+├── roadmap.trees/
+└── roadmap.two_pointers/
